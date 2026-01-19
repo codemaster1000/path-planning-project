@@ -1,0 +1,30 @@
+# ROS2
+build/
+install/
+log/
+*.pyc
+__pycache__/
+*.so
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+
+# Test coverage
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
